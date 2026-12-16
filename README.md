@@ -32,7 +32,7 @@ A cloud-powered MERN stack web application designed to help NGOs manage and redi
 ![Admin Dashboard](KindPlate-main/images/AdminDB.png)
 
 ### 🥗 Food Posts
-![Food Post](KindPlate-main/images/Foodpost.png)
+![Food Post](KindPlate-main/images/FoodPost.png)
 
 ---
 
