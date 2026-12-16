@@ -153,6 +153,3 @@ Then open http://localhost:5173 in your browser.
 
 ## 🤝 Contributor
 - Gudiya Singh
-
-## 📃 License
-This project is licensed under the MIT License.
