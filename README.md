@@ -20,19 +20,19 @@ A cloud-powered MERN stack web application designed to help NGOs manage and redi
 ## 📸 Screenshots
 
 ### 🔐 Login Screen
-![Login Screen](images/Login.png)
+![Login Screen](KindPlate-main/images/Login.png)
 
 ### 🏠 Home Page
-![HomePage](images/HomePage.png)
+![HomePage](KindPlate-main/images/HomePage.png)
 
 ### 🧑 Donor Dashboard
-![Donor Dashboard](images/DonorDB.png)
+![Donor Dashboard](KindPlate-main/images/DonorDB.png)
 
 ### 🧑‍💻 Admin Dashboard
-![Admin Dashboard](images/AdminDB.png)
+![Admin Dashboard](KindPlate-main/images/AdminDB.png)
 
 ### 🥗 Food Posts
-![Food Post](images/Foodpost.png)
+![Food Post](KindPlate-main/images/Foodpost.png)
 
 ---
 
